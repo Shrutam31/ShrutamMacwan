@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Effect -->
 
-<h3>Software Developer | Data Science Enthusiast | Pattern Seeker</h3>
+<h3>Data Engineer | Cloud Data Architectures | Medallion Lakehouses</h3>
 
 <!-- <p align="center">
 <a href="https://www.linkedin.com/in/shrutam-macwan-b31a99237/">
@@ -17,23 +17,18 @@
 </p>
 </div> -->
 
-👨‍💻 About Me
 
-I am a Software Developer with 1 year of industry experience, currently pivoting my focus toward the vast universe of Data Science.
+🧑‍💻 About Me
 
-My approach to technology is driven by a core philosophy: Intuition before Computation.
+I am a Data Engineer specializing in architecting resilient data platforms and building scalable automated workflows—from real-time streaming to complex batch aggregations. I leverage my foundational background in software development to engineer robust, production-ready data pipelines using strict software engineering principles. 
 
-"You must feel the data to truly understand it."
+My focus is on designing Medallion architectures and transforming raw data into reliable business intelligence using the modern data stack.
 
-I believe that data is more than just rows and columns; it has a heartbeat and a narrative. My goal isn't just to run algorithms, but to develop an intuitive connection with the dataset—understanding the "why" behind the "what." I combine my rigorous software engineering discipline with analytical creativity to uncover hidden stories within complex systems.
-
-🔭 I’m currently working on End-to-end Machine Learning pipelines.
-
-🌱 I’m currently learning Deep Learning architectures and Advanced NLP.
-
-👯 I’m looking to collaborate on Open source data visualization projects.
-
-💬 Ask me about Python, Software Architecture, and Data Intuition.
+* 🔭 **I’m currently working on:** End-to-end Data Lakehouse architectures and Change Data Capture (CDC) pipelines.
+* 🌱 **I’m currently mastering:** Databricks, Apache Airflow, dbt, Azure Data Factory, and PySpark.
+* 👯 **I’m looking to collaborate on:** Open-source data engineering and scalable cloud infrastructure projects.
+* 💬 **Ask me about:** Python, SQL, ETL/ELT optimization, and Medallion architecture.
+* ⚡ **Fun fact:** When I'm not orchestrating data pipelines, you can usually find me analyzing counter-attacking chess openings or dialing in my morning fitness routine.
 
 
 ⚡ Fun Fact
